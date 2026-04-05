@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Cast - Smart TV Control",
+  "description": "A production-grade, scalable, SaaS-level Web-Based Android TV Control Platform with real-time interaction, intelligent automation, and premium UX.",
+  "requestFramePermissions": ["microphone"]
+}
